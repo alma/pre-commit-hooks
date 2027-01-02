@@ -30,11 +30,11 @@ jobs:
           persist-credentials: false
 
       - name: Install tools
-        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
         env:
           MISE_LOCKED: 1 # only install the versions and checksums of mise.lock
         with:
-          version: 2026.11.14
+          version: 2026.12.21
 
       - name: Run pre-commit checks
         run: prek run --all-files --show-diff-on-failure --color=always
@@ -55,11 +55,11 @@ jobs:
           persist-credentials: false
 
       - name: Install tools
-        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
         env:
           MISE_LOCKED: 1 # only install the versions and checksums of mise.lock
         with:
-          version: 2026.11.14
+          version: 2026.12.21
 
       - name: Run hook tests
         run: bats tests/
